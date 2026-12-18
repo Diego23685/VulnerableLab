@@ -2,6 +2,14 @@
 
 Hands-on web application security training environment built with **PHP and MySQL** for local execution on **Laragon**.
 
+## Screenshots
+
+### Lab Dashboard
+![VulnerableLab Dashboard](docs/screenshots/dashboard.png)
+
+### Interactive Lab & Code Comparison
+![SQL Injection Lab](docs/screenshots/sqli-lab.png)
+
 ## Requirements
 - Laragon with Apache/Nginx and MySQL running.
 - PHP 8.2+ recommended (PHP 8.1+ compatible).
@@ -52,3 +60,6 @@ Simulated identities for IDOR, Broken Access Control, and CSRF:
 - Do not configure port forwarding or public tunnels to this project.
 - Never use real credentials or sensitive data.
 - Vulnerable modes are intentionally insecure for strictly educational use.
+
+## License
+Distributed under the [MIT License](LICENSE).
