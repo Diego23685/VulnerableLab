@@ -1,0 +1,7 @@
+=== Lab Security Policy ===
+File: security-policy.txt
+Classification: PUBLIC
+
+1. Never concatenate user-supplied paths directly into file-reading calls.
+2. Use explicit allowlists or indirect IDs to map downloadable documents.
+3. Verify with realpath() that the resolved path stays inside the allowed directory.

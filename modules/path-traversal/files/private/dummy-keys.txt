@@ -1,0 +1,12 @@
+============================================================
+FICTIONAL RESTRICTED FILE — MUST NOT BE WEB-ACCESSIBLE
+Location: files/private/dummy-keys.txt
+============================================================
+
+This file resides outside /files/public/ and contains completely
+invented data to demonstrate Path Traversal impact:
+
+- Mock signing key: LAB-DEMO-SIGNING-KEY-0001
+- Lab verification marker: VL-PT-CONFINEMENT-OK
+- Note: If you read this content through the web viewer, the
+  server failed to validate the file path before opening it.

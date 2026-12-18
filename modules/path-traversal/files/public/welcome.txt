@@ -1,0 +1,7 @@
+=== VulnerableLab Public Document ===
+File: welcome.txt
+Classification: PUBLIC
+
+Welcome to the VulnerableLab public document viewer.
+All files inside /files/public/ are intended to be freely
+readable by any user in the training environment.

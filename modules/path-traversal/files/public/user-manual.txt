@@ -1,0 +1,8 @@
+=== User Manual ===
+File: user-manual.txt
+Classification: PUBLIC
+
+Quick start:
+- Choose any public document listed in the viewer.
+- Compare Vulnerable mode against Fixed mode with the same parameter.
+- Check the path inspector to see how relative '..' segments resolve.
